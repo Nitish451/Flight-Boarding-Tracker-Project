@@ -2,7 +2,7 @@
 
 «A web-based academic project developed to apply Data Structures & Algorithms (DAA) concepts in a practical application.»
 
-Project live on - " https://flight-boarding-tracker.vercel.app/ "
+Project live on - " https://airplane-beige.vercel.app/ "
 
 ## 📌 About
 
